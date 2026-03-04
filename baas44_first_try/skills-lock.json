@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "skills": {
+    "base44-cli": {
+      "source": "base44/skills",
+      "sourceType": "github",
+      "computedHash": "2fcf9421c242fe42f96e6a6de7c8ad69a8ca4c1481ae8b3dc86bd664edcfbe8a"
+    },
+    "base44-sdk": {
+      "source": "base44/skills",
+      "sourceType": "github",
+      "computedHash": "190b4ddfd554b74e2f4ebf7811e2c436e0a580b3b18fa0ab68276da877d31db0"
+    }
+  }
+}

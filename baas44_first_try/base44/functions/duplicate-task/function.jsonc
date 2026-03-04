@@ -1,0 +1,5 @@
+{
+  "name": "duplicate-task",
+  "entry": "index.ts",
+  "description": "Create a copy of an existing Task and return the new record."
+}
